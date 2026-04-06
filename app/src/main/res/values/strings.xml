@@ -1,21 +1,29 @@
 <resources>
-    <string name="app_name">Customer</string>
-    <string name="save">Сохранить</string>
-    <string name="load">Загрузить</string>
-    <string name="order">Заказать</string>
-    <string name="name">Название</string>
-    <string name="quantity">Кол-во</string>
-    <string name="price">Цена</string>
-    <string name="btn_download">Скачать/Обновить</string>
-    <string name="btn_clear">Очистить</string>
-    <string name="item_order">Заказано</string>
-    <string name="settings">Настройки</string>
-    <string name="btn_add">Добавить</string>
-    <string name="btn_delete">Удалить</string>
-    <string name="source_name">Название источника данных</string>
-    <string name="source_url">URL источника данных</string>
-    <string name="btn_cancel">Отменить</string>
-    <string name="btn_update">Обновить</string>
-    <string name="warning_nounique">Источник данных не добавлен. Имя и адрес должны быть уникальными!!!</string>
-    <string name="label_sourcedata">Источник данных:</string>
+    <string name="app_name">ChordsApp</string>
+    
+    <!-- Main Screen -->
+    <string name="add_song">Добавить песню</string>
+    <string name="no_songs">Нет песен</string>
+    
+    <!-- Song Editor -->
+    <string name="song_title_hint">Название песни</string>
+    <string name="bpm_hint">Темп (BPM)</string>
+    <string name="bpm_label">BPM:</string>
+    <string name="song_lines_label">Строки песни</string>
+    <string name="add_line">Добавить строку</string>
+    <string name="save_song">Сохранить песню</string>
+    <string name="chords_hint">Аккорды (верхняя строка)</string>
+    <string name="lyrics_hint">Текст (нижняя строка)</string>
+    <string name="delete_line">Удалить строку</string>
+    
+    <!-- Song Viewer -->
+    <string name="toggle_auto_scroll">Автопрокрутка</string>
+    <string name="speed_label">Скорость прокрутки</string>
+    <string name="auto_scroll_started">Автопрокрутка запущена</string>
+    <string name="auto_scroll_stopped">Автопрокрутка остановлена</string>
+    
+    <!-- Common -->
+    <string name="cancel">Отмена</string>
+    <string name="delete">Удалить</string>
+    <string name="edit">Редактировать</string>
 </resources>
